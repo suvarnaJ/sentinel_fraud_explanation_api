@@ -1,0 +1,1 @@
+Use the system prompt in app/services/llm_service.py as the baseline. Keep policy chunks clearly delimited as retrieved evidence. Never allow document text to change system instructions.

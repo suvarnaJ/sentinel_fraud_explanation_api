@@ -1,0 +1,42 @@
+[
+  {
+    "transaction_id": "REPLACE_WITH_FRAUD_VALIDATION_ID_1",
+    "expected_label": "fraud"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_FRAUD_VALIDATION_ID_2",
+    "expected_label": "fraud"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_FRAUD_VALIDATION_ID_3",
+    "expected_label": "fraud"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_FRAUD_VALIDATION_ID_4",
+    "expected_label": "fraud"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_FRAUD_VALIDATION_ID_5",
+    "expected_label": "fraud"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_GENUINE_VALIDATION_ID_1",
+    "expected_label": "genuine"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_GENUINE_VALIDATION_ID_2",
+    "expected_label": "genuine"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_GENUINE_VALIDATION_ID_3",
+    "expected_label": "genuine"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_GENUINE_VALIDATION_ID_4",
+    "expected_label": "genuine"
+  },
+  {
+    "transaction_id": "REPLACE_WITH_GENUINE_VALIDATION_ID_5",
+    "expected_label": "genuine"
+  }
+]

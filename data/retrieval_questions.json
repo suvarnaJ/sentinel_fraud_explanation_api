@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the guidelines for suspicious UPI transactions?",
+    "expected_document_id": "REPLACE_DOC_ID_1"
+  },
+  {
+    "question": "What indicators suggest unusual transaction velocity?",
+    "expected_document_id": "REPLACE_DOC_ID_2"
+  },
+  {
+    "question": "How should transactions from new devices be assessed?",
+    "expected_document_id": "REPLACE_DOC_ID_3"
+  },
+  {
+    "question": "What is the chargeback investigation process?",
+    "expected_document_id": "REPLACE_DOC_ID_4"
+  },
+  {
+    "question": "How should suspicious accounts be escalated?",
+    "expected_document_id": "REPLACE_DOC_ID_5"
+  },
+  {
+    "question": "What are the high-risk merchant indicators?",
+    "expected_document_id": "REPLACE_DOC_ID_6"
+  },
+  {
+    "question": "When should a payment be blocked?",
+    "expected_document_id": "REPLACE_DOC_ID_7"
+  },
+  {
+    "question": "How should shared devices be investigated?",
+    "expected_document_id": "REPLACE_DOC_ID_8"
+  },
+  {
+    "question": "How should unusual transaction amounts be reviewed?",
+    "expected_document_id": "REPLACE_DOC_ID_9"
+  },
+  {
+    "question": "How should suspected fraud be reported?",
+    "expected_document_id": "REPLACE_DOC_ID_10"
+  }
+]

@@ -1,0 +1,11 @@
+Question	                                                Expected document
+What are the guidelines for suspicious UPI transactions?	UPI Policy
+What are the indicators of unusual transaction velocity?	Fraud Playbook
+How should new devices be evaluated?	Device Risk Policy
+What is the process for investigating chargebacks?	Chargeback Guidelines
+How are suspicious accounts escalated?	Investigation SOP
+What are the high-risk merchant indicators?	MCC Risk Policy
+What is the procedure for transaction blocking?	Payment Security Policy
+How should shared devices be investigated?	Device Investigation Guide
+What are the rules for reviewing unusual transaction amounts?	Transaction Monitoring Policy
+What is the process for reporting suspected fraud?	Fraud Reporting Guidelines
